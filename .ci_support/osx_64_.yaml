@@ -21,7 +21,7 @@ libboost_headers:
 macos_machine:
 - x86_64-apple-darwin13.4.0
 openssl:
-- '3.5'
+- '4'
 rust_compiler:
 - rust
 target_platform:
